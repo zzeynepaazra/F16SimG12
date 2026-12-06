@@ -1,0 +1,5 @@
+F-16 mesh originally copied from aircraft_3d_animation/3d_models/f16_3d_model.mat.
+Upstream project: https://github.com/Ro3code/aircraft_3d_animation
+Upstream license provided with the supplied folder: GPL-3.0, copied alongside this file.
+The upstream F-16 import definitions are in that project's import_stl_model/F-16 folder.
+No claim is made that the mesh center equals the flight model center of gravity.
