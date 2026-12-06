@@ -177,3 +177,5 @@ Trim acceptance, maneuver definitions and previous numerical corrections are
 explained in [the model notes](docs/MODEL_NOTES.md). The
 [historical manual](docs/F16Manual.pdf) describes the original model; use this
 README for current setup and running instructions.
+
+Link for Google Docs Group 12: https://docs.google.com/document/d/1yyKAPdzoNiFajP44moozNjv2dkiCdKfjPRnv19rNjgM/edit?usp=sharing
